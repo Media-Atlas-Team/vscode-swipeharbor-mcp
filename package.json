@@ -1,0 +1,60 @@
+{
+  "name": "swipeharbor-mcp",
+  "displayName": "SwipeHarbor MCP Connector",
+  "description": "1-click hosted MCP server installer for SwipeHarbor 9-network ad intelligence in VS Code and Cursor (Media Atlas).",
+  "version": "1.0.0",
+  "publisher": "media-atlas",
+  "license": "MIT",
+  "author": {
+    "name": "Media Atlas",
+    "email": "contact@mediaatl.as",
+    "url": "https://swipeharbor.com"
+  },
+  "homepage": "https://swipeharbor.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/media-atlas/vscode-swipeharbor-mcp.git"
+  },
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.96.0"
+  },
+  "categories": [
+    "Chat",
+    "Other"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "swipeharbor",
+    "ad-intelligence",
+    "cursor",
+    "media-atlas"
+  ],
+  "activationEvents": [
+    "onCommand:swipeharbor.connectMcp",
+    "onCommand:swipeharbor.openDocs",
+    "onCommand:swipeharbor.openBrandLookup"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "swipeharbor.connectMcp",
+        "title": "SwipeHarbor: Connect Hosted MCP Server"
+      },
+      {
+        "command": "swipeharbor.openDocs",
+        "title": "SwipeHarbor: Open Hosted MCP Docs"
+      },
+      {
+        "command": "swipeharbor.openBrandLookup",
+        "title": "SwipeHarbor: Open Brand Ad Lookup"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "NODE_OPTIONS=--max-old-space-size=512 node --test test.mjs"
+  },
+  "dependencies": {}
+}
