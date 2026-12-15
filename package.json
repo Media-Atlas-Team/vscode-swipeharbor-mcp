@@ -1,7 +1,7 @@
 {
   "name": "swipeharbor-mcp",
   "displayName": "SwipeHarbor MCP Connector",
-  "description": "1-click hosted MCP server installer for SwipeHarbor 9-network ad intelligence in VS Code and Cursor (Media Atlas).",
+  "description": "1-click hosted MCP v1.4.0 server installer for SwipeHarbor 11+-network ad intelligence (incl. MSN Native, Yahoo Native & Spoken Video Ad Transcripts) in VS Code and Cursor (Media Atlas).",
   "version": "1.0.0",
   "publisher": "media-atlas",
   "license": "MIT",
