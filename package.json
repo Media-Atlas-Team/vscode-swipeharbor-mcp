@@ -1,7 +1,7 @@
 {
   "name": "swipeharbor-mcp",
   "displayName": "SwipeHarbor MCP Connector",
-  "description": "1-click hosted MCP v1.4.0 server installer for SwipeHarbor 11+-network ad intelligence (incl. MSN Native, Yahoo Native & Spoken Video Ad Transcripts) in VS Code and Cursor (Media Atlas).",
+  "description": "1-click hosted MCP v1.4.1 server installer for SwipeHarbor 12-network ad intelligence (incl. Meta, NewsBreak, MSN Native, Yahoo Native & Spoken Rumble Video Ad Transcripts) in VS Code and Cursor (Media Atlas).",
   "version": "1.0.0",
   "publisher": "media-atlas",
   "license": "MIT",
@@ -13,7 +13,7 @@
   "homepage": "https://swipeharbor.com/mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/media-atlas/vscode-swipeharbor-mcp.git"
+    "url": "https://github.com/Media-Atlas-Team/vscode-swipeharbor-mcp.git"
   },
   "icon": "media/icon.png",
   "engines": {
